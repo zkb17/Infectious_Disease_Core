@@ -1,0 +1,74 @@
+Antimicrobial principles|MIC|Lowest concentration that prevents visible microbial growth in standardized testing|Distinguish inhibition from killing; compare MIC with organism- and drug-specific breakpoints.|4:3-5;6:1-2
+Antimicrobial principles|MBC|Lowest concentration killing at least 99.9% of the initial bacterial inoculum|A laboratory killing endpoint, not simply absence of visible growth.|6:1-3;16:6
+Antimicrobial principles|Post-antibiotic effect|Persistent growth suppression after drug concentration falls below MIC|Supports extended intervals for some concentration-dependent antibiotics.|4:5;6:1-3
+Antimicrobial principles|LADME|Liberation, absorption, distribution, metabolism, excretion|Liberation and absorption are input; distribution, metabolism and excretion determine exposure and disposition.|4:7-11
+Antimicrobial principles|Time-dependent activity|Fraction of time free drug concentration exceeds MIC (fT > MIC)|Beta-lactams are classic examples; prolonged infusions may improve exposure in selected situations.|4:13-24;6:3
+Antimicrobial principles|Concentration-dependent activity|Peak concentration relative to MIC (Cmax/MIC)|Aminoglycosides show concentration-dependent killing and a post-antibiotic effect.|4:13-24;6:3
+Antimicrobial principles|Exposure-dependent activity|Area under concentration-time curve relative to MIC (AUC/MIC)|Important for vancomycin and fluoroquinolones; PK/PD measures are more useful than oversimplified class rules.|4:13-24;6:3;extra
+Antimicrobial principles|Two-compartment pharmacokinetics|Early distribution phase followed by a later elimination-dominant phase|Very early post-dose concentrations may reflect distribution rather than clearance.|4:9-12;2:8
+Antimicrobial principles|Superinfection|Secondary infection during antimicrobial therapy due in part to disruption of normal flora|Antibiotic selection pressure can predispose to C. difficile or Candida overgrowth.|4:5;6:1-2
+Antimicrobial principles|Empiric therapy|Treatment initiated based on likely organisms before definitive pathogen identification|Reassess and narrow therapy when diagnostic and susceptibility information returns.|15:2-6;16:26
+Antimicrobial principles|Definitive therapy|Organism- and susceptibility-directed treatment after microbiologic identification|Consider infection site and host factors, not just the susceptibility report.|15:2-6;16:26
+Antimicrobial principles|Source control|Drainage, debridement or removal of an infected focus or device when indicated|Antibiotics alone may fail with an abscess, necrotic tissue or infected foreign body.|16:2-5;19:31-39
+Antimicrobial principles|SHOPPING framework|Spectrum, Host, Organism, Pharmacokinetics, Penetration, Iatrogenic problems, Nursing, General stewardship|Lecture framework for selecting a clinically useful antimicrobial rather than simply a broad-spectrum one.|15:5-6
+Resistance|mecA|Encodes altered penicillin-binding protein PBP2a in MRSA|Most beta-lactams bind PBP2a poorly; certain newer cephalosporins can bind it.|1:11;16:19-25
+Resistance|vanA / vanB|Alter peptidoglycan precursor termini from D-Ala-D-Ala toward D-Ala-D-Lac|Reduced vancomycin target affinity leads to resistance.|2:10-12
+Resistance|ESBL|Enzyme that hydrolyzes many extended-spectrum cephalosporins and penicillins|Carbapenems often preferred for invasive ESBL Enterobacterales; confirm susceptibility and site.|16:24;web:amr
+Resistance|AmpC beta-lactamase|Class C beta-lactamase with potential inducible expression or derepression|Certain Enterobacterales can become resistant during ceftriaxone treatment; cefepime may remain active.|16:2-5;web:amr
+Resistance|KPC|Class A serine carbapenemase|Some modern beta-lactamase inhibitors inhibit KPC; agent choice depends on susceptibility.|16:24-25;web:amr
+Resistance|NDM|Class B zinc-dependent metallo-beta-lactamase|Avibactam alone does not inhibit NDM; aztreonam is stable to metallo-beta-lactamases but other enzymes may hydrolyze it.|extra;web:amr
+Resistance|D-test|Detects inducible clindamycin resistance in erythromycin-resistant staphylococci or streptococci|Flattening of clindamycin inhibition zone near erythromycin suggests inducible erm-mediated resistance.|5:7-8;extra
+Resistance|katG|Encodes catalase-peroxidase required for isoniazid activation|Loss or alteration can produce INH resistance.|17:2;18:22-24
+Resistance|rpoB|Encodes beta subunit of bacterial RNA polymerase|Mutations are a major mechanism of rifampin resistance in TB.|17:2;18:25-29
+Resistance|pncA|Encodes pyrazinamidase needed to activate pyrazinamide|Mutations reduce drug activation.|17:3;18:31-32
+Resistance|MDR-TB|Resistance to at least isoniazid and rifampin|Requires specialized multidrug treatment and susceptibility testing.|18:45-50;web:tb
+Resistance|XDR-TB (current WHO definition)|MDR/RR-TB with fluoroquinolone resistance plus resistance to at least bedaquiline or linezolid|Distinguish from historical injectable-based definition; use current guidance.|18:45-50;extra
+Vectors|Anopheles mosquito|Malaria; some lymphatic filariasis transmission|Typically bites dusk to dawn; female mosquitoes take blood meals.|7:7-11;9:35-46
+Vectors|Aedes mosquito|Dengue, Zika, chikungunya and urban yellow fever|Many medically important Aedes bite during daytime and breed in containers.|7:7-11;14:18-26
+Vectors|Culex mosquito|West Nile virus, Japanese encephalitis and some lymphatic filariasis|Often dusk/night biting; birds are important reservoirs in West Nile cycles.|7:7-11;14:14-17
+Vectors|Ixodes tick|Lyme disease, babesiosis, anaplasmosis, Powassan virus|Hard tick; several pathogens may share one exposure.|7:17-19;12:42-46
+Vectors|Dermacentor tick|Rocky Mountain spotted fever and tularemia|Hard tick; geographic and species variation matters.|7:17-19;12:11-23
+Vectors|Amblyomma americanum (lone star tick)|Ehrlichiosis and alpha-gal syndrome association|Alpha-gal syndrome is an allergy, not an infection.|7:17-19;12:36-41
+Vectors|Simulium black fly|Onchocerca volvulus|Breeds near fast-flowing rivers; adult filariae in nodules and microfilariae in skin/eyes.|7:12-13;8:33-58
+Vectors|Chrysops deer fly|Loa loa; some deer flies transmit tularemia mechanically|Daytime exposure; daytime peripheral microfilaremia in loiasis.|8:60-65;11:11
+Vectors|Phlebotomine sand fly|Leishmania and Bartonella bacilliformis|Leishmania undergoes development within vector; specific geography matters.|7:12;11:38-52
+Vectors|Tsetse fly|African trypanosomiasis|Glossina transmits T. brucei in sub-Saharan Africa.|7:12-13
+Vectors|Triatomine bug|Trypanosoma cruzi|Parasite-containing feces contaminate bite site or mucous membrane.|7:14
+Vectors|Body louse|Epidemic typhus, trench fever, louse-borne relapsing fever|Louse feces or crushed infected lice can transmit organisms; hygiene and clothing matter.|7:15;12:28
+Vectors|Flea|Plague and murine typhus|Rodent-associated cycles; transmission routes differ by pathogen.|7:6;7:15;12:29-31
+Vectors|Chigger (larval trombiculid mite)|Scrub typhus|Orientia transmitted by infected larval mites.|7:20-21;12:33
+Vectors|Biological transmission|Pathogen multiplies and/or develops within the vector before transmission|Includes propagative, cyclopropagative and cyclodevelopmental patterns.|7:6
+Vectors|Mechanical transmission|Passive physical transport of pathogen by arthropod without required development or multiplication|House flies can transfer pathogens from contaminated material to food.|7:6
+Vectors|Propagative transmission|Multiplication without change in developmental form|Example from lecture: Yersinia in fleas.|7:6
+Vectors|Cyclopropagative transmission|Multiplication with developmental change in vector|Example: Plasmodium in Anopheles.|7:6
+Vectors|Cyclodevelopmental transmission|Developmental change without multiplication in vector|Example: filarial larvae developing to infective L3 stage.|7:6;8:8
+Immunoparasitology|Type 2 immune response|Th2-associated IL-4, IL-5, IL-13, IgE and eosinophilia|Helminth responses overlap with allergic responses; protective effects depend on species.|10:12-22
+Immunoparasitology|IL-4|Promotes Th2 differentiation and IgE class switching|Works with other type 2 signals; IgE binds Fc epsilon RI on mast cells.|10:14-17
+Immunoparasitology|IL-5|Promotes eosinophil development, survival and activation|Eosinophils can participate in antihelminth responses.|10:14-22
+Immunoparasitology|IL-13|Promotes mucus production and epithelial changes aiding worm expulsion|Also contributes to airway hyperreactivity in allergic disease.|10:14-22
+Immunoparasitology|Type I hypersensitivity|IgE-mediated mast-cell activation and degranulation|Immediate allergic reactions; antigen crosslinks receptor-bound IgE.|10:11-17
+Immunoparasitology|Type III hypersensitivity|Immune-complex deposition with complement activation and inflammation|Distinct from direct IgE-mediated allergy; immune complexes contribute to tissue injury.|10:11;extra
+Immunoparasitology|Hygiene hypothesis|Reduced exposure to certain microbes or parasites early in life may alter immune regulation and allergic disease risk|Association and mechanistic hypothesis, not an indication to deliberately acquire helminths.|10:23-96
+Immunoparasitology|Regulatory T cells|Immune regulation partly through IL-10 and TGF-beta pathways|Chronic helminth infections can induce regulatory responses that modulate inflammation.|10:44-96
+Immunoparasitology|Type 1 diabetes mechanism|T-cell-mediated autoimmune destruction of pancreatic beta cells|Distinct from type 2 diabetes; helminth immunomodulation is studied experimentally, not established therapy.|10:3;10:24-96
+Malaria life cycle|Sporozoite|Mosquito-inoculated stage that invades hepatocytes|Introduced by infected female Anopheles.|9:35-41
+Malaria life cycle|Merozoite|Stage released from hepatic or erythrocytic schizonts that invades erythrocytes|Blood-stage cycles produce clinical symptoms.|9:35-46
+Malaria life cycle|Hypnozoite|Dormant liver stage of P. vivax and P. ovale|Causes relapse; requires specific liver-stage therapy after G6PD assessment.|9:41-46;9:82-84
+Malaria life cycle|Gametocyte|Sexual blood-stage form taken up by mosquito|Fertilization and subsequent development occur in mosquito.|9:35-46
+Malaria life cycle|Thick blood smear|Sensitive microscopy for detecting malaria parasites|RBCs are lysed, concentrating parasites; thin smear complements it.|9:70-78
+Malaria life cycle|Thin blood smear|Microscopy for species identification and parasitemia estimation|Preserved RBC morphology helps species differentiation.|9:70-78
+Malaria life cycle|Sequestration|Adhesion of falciparum-infected erythrocytes to microvascular endothelium|Contributes to tissue hypoxia, lactic acidosis and cerebral disease.|9:59-68
+Malaria life cycle|Severe malaria treatment|Prompt IV artesunate followed by full oral antimalarial course|Monitor for delayed hemolysis; severity, not species alone, determines need for IV therapy.|9:80-84;web:malaria
+War wounds|Initial wound prophylaxis|Short injury-specific antimicrobial prophylaxis alongside timely irrigation and debridement|Prophylaxis differs from established infection treatment; follow current JTS/local guidance.|19:25-32
+War wounds|Established wound infection|Clinical evidence of invasive infection rather than mere bacterial colonization|Deep tissue cultures, repeated assessment and surgical source control inform treatment.|19:8;19:34-37
+War wounds|Invasive fungal wound infection|Recurrent tissue necrosis after debridement with fungal invasion in high-risk trauma|Urgent serial debridement and expert-directed systemic mold-active therapy; obtain tissue histology/culture.|19:22-24;19:38-39
+War wounds|Multidrug-resistant Gram-negative infection|Healthcare-associated resistant Gram-negative organisms complicating trauma care|Organism distribution can change across evacuation; prioritize culture-guided treatment and infection control.|19:15-21;19:42-46
+War wounds|Infection prevention during evacuation|Hand hygiene, contact precautions when indicated and environmental cleaning|Prevents healthcare-associated transmission of resistant organisms among casualties.|19:42-46
+Virology principles|Arbovirus|Virus transmitted biologically by an arthropod vector|Not a single taxonomic family; flaviviruses, alphaviruses and some bunyaviruses are examples.|14:10-13
+Virology principles|Dead-end host|Host that does not usually generate sufficient viremia to sustain vector transmission|Humans and horses are generally dead-end hosts for West Nile virus.|14:10-17
+Virology principles|Antibody-dependent enhancement|Preexisting non-neutralizing antibodies can facilitate infection of Fc receptor-bearing cells|Can contribute to severe dengue after heterotypic infection.|14:18-19;extra
+Virology principles|Replication-competent vaccinia vaccine|Live vaccine capable of replication and transmission from inoculation site|ACAM2000 has substantial contraindications and contact precautions; JYNNEOS is replication-deficient.|13:8
+Virology principles|Rabies postexposure prophylaxis|Wound cleansing and vaccine, plus HRIG for those not previously vaccinated when PEP indicated|Prior vaccination changes regimen; immunocompromised patients need additional considerations.|13:24;web:rabies
+Anaerobic physiology|Obligate anaerobe|Organism unable to grow under ordinary oxygenated conditions|Limited detoxification of reactive oxygen species is common; exceptions exist.|0:5-10
+Anaerobic physiology|Polymicrobial anaerobic infection|Mixed infection in which facultative organisms help lower local oxygen tension|Abscesses, ischemic tissue and disrupted mucosal barriers favor anaerobic growth.|0:12-26
+Anaerobic physiology|Double-zone hemolysis|Characteristic inner complete and outer incomplete hemolysis of C. perfringens on blood agar|A laboratory identification clue; alpha and theta toxins contribute.|0:31-36;0:65-66
