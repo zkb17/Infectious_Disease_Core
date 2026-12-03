@@ -1,21 +1,21 @@
-# InfectioCore
-A static, lecture-first infectious disease study app. No server, accounts, external packages or API keys required.
+# InfectioCore v2.0
 
-## Run locally
-Open `index.html` directly in a modern browser. All study content is embedded. Offline installation requires an HTTPS site or localhost. For local PWA testing, run `python -m http.server 8000` in this directory and open `http://localhost:8000`.
+A static, offline-capable infectious disease study site. Curriculum scope: the 20 supplied USUHS PDFs (871 pages). The site contains 145 pathogen/organism profiles, 89 antimicrobial profiles, 73 concepts and 33 three-step cases. Some profiles are deliberately sparse because they are named in an overview table rather than taught in detail. No original lecture PDFs are included.
 
-## GitHub Pages
-1. Create a GitHub repository (e.g. `InfectioCore`). Public repositories are generally eligible for free GitHub Pages; ensure you have permission to publish course-derived material.
-2. Upload the **contents** of this folder into the repository root, not a nested folder. The important runtime files are `index.html`, `manifest.webmanifest`, `sw.js`, `icon.svg`, and both PNG icons. The data and text source files are optional editable authoring material.
-3. Go to repository Settings → Pages → Build and deployment → Source: Deploy from a branch → `main` and `/ (root)` → Save.
-4. Once GitHub deploys, use the Pages URL shown in Settings (usually `https://YOUR-USERNAME.github.io/InfectioCore/`).
-5. Use the browser install action (or iOS Safari Share → Add to Home Screen) if available. After an online load and successful service worker cache, core study features are usable offline. External guideline links require internet.
+## Start studying
+Open `index.html` in a browser, or deploy all files to GitHub Pages. On the Quiz builder, choose **Precision relationship drill** or a quick preset (Vectors, Histopathology, Microscopy, Reservoirs, Viral genomes, Drug targets, etc.). Set the prompt side, answer side, direction and optional topic filters. For example, choose Pathogen → Arthropod vector, or choose Arthropod vector → Disease / syndrome, and no unrelated categories will be mixed into that session. The standard quiz builder still supports individual-field and topic filters.
 
-## Study modes
-Rapid MCQ, free response with self-grading, flashcards, three-step case vignettes, review due/missed/bookmarked prompts, reference atlas, comparison tables. Each MCQ provides immediate feedback. Keyboard 1–4 and Enter (outside text fields) support rapid sessions. Free-response grading is manual, not AI grading. The course-linked filter includes profiles with supplemental clinical details; it does not imply every field is in the cited lecture. Supplemental-only means no lecture reference.
+Multiple-choice feedback explains each choice; the rapid bank uses curated facts, field-specific teaching notes and context from related profiles. Shared exact/recognized hierarchical associations are excluded from false choices; alternative accepted matches are shown. Some small categories have two or three answer choices. Histopathology and microscopy prompts are text descriptions, not image-recognition stations. The clinical cases have individually written distractor explanations. Free response is self-graded; a switch-to-MC option is available. Sources appear in feedback. Not every generated option has been clinically reviewed, and semantic overlaps can still occur, especially for broader clinical profiles. Educational use only; check guidelines and supervision for clinical decisions.
 
-## Data and editing
-`data.json` is the structured content; the included pipe-delimited text files are the authoring inputs. The runtime embeds the JSON in `<script id="dataset" type="application/json">` for offline and direct-file access. Use `python update_data.py` after editing the JSON (the authoring text files are snapshots; changing them alone does not change the app). Increment the cache name in `sw.js` when deploying updates. Question identifiers depend on record IDs: preserve IDs to retain progress compatibility. The app stores progress in localStorage on the current origin; no cross-device synchronization or accounts. Export/import progress in Sources & backup to transfer devices. A backup replaces progress rather than merging it.
+## GitHub Pages deployment
+1. Extract the ZIP locally.
+2. Create a GitHub repository, e.g. `InfectioCore`, or use your existing repository.
+3. Upload all extracted files to the repository root, replacing the existing files. Delete obsolete v1 `pathogens.txt`, `drugs.txt`, `concepts.txt`, and `cases.txt` if present; they are no longer used.
+4. In repository Settings → Pages, select Deploy from a branch, `main`, `/ (root)`, and save.
+5. Open the Pages URL. The service worker cache is versioned to v2; reload after the new deployment. A stale page may require closing/reopening the site or clearing the old service-worker cache.
 
-## Scope and limitations
-Original educational paraphrases from 20 supplied PDFs (871 pages) plus supplemental medical knowledge and selected CDC, IDSA and drug-label references. No source PDF or slide images are bundled. References are topic-level page ranges; this is not a complete reproduction of every slide, and some clinical material is not present in the course PDFs. Rapid prompts are generated from curated fields; case steps are separately authored. Distractors are drawn from related profiles, so some overlapping clinical facts can exist: select the best complete match. The case explanations explain the correct reasoning; some distractor notes are general rather than fully individualized. No real patient data, dosing calculator, prescribing recommendation or exhaustive product-label contraindication list. Current guidelines and supervision are required for real care. Some legacy agents appear for course recognition rather than current prescribing. Review before sharing publicly.
+## Progress
+Local browser progress is stored separately from version 1, because many question identities, answers and the course scope changed. Existing v1 data is not erased; this edition intentionally begins a new progress record. Export and import v2 JSON backups under Sources & backup. Progress is not synced automatically across devices.
+
+## Editing content
+`data.json` is the canonical content database. `index.html` embeds this JSON so the site works without a backend. After editing the JSON, run `python update_data.py` to rebuild the embedded dataset and redeploy. When adding facts, keep the existing IDs stable. The `why` and `fieldSources` dictionaries provide specific teaching notes and page references; `;` separates multiple values for structured association fields. Maintain scope to the supplied lecture topics. The source inventory and external confirmation links are embedded in the app. The v2 service worker caches the app shell after a successful online load; actual installation/offline behavior depends on browser support.
